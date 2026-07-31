@@ -1,0 +1,204 @@
+      *{
+    padding-inline-start: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    background: rgba(255, 255, 255, 0.5);
+}
+.navbar-brand{
+    font-weight: 2rem;
+    color: black;
+    font-family: "Fleur De Leah", cursive;
+    font-size: 50px;
+}
+.navbar-brand:hover{
+   
+    color: black;
+}
+.nav-link{
+    margin-right: 10px;
+    margin-left: 10px;
+    color: black;
+    font-family: "Rubik", sans-serif;
+    text-transform: uppercase;
+    transition: .4s;
+    
+}
+.nav-link:hover{
+    color: white;
+    background: rgba(248, 26, 99, 0.5);
+    border-radius: 40px;
+    transform: scale(1.1);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.search{
+    height: 40px;
+    width: 80%;
+    border-radius: 60px;
+    outline: none;
+    font-family: "Rubik", sans-serif;
+    margin-right: -35px;
+    border: 2px solid rgb(248, 26, 99);
+}
+.btn0{
+    height: 40px;
+    width: 40%;
+    outline: none;
+    border: none;
+    font-family: "Rubik", sans-serif;
+    background: rgb(248, 26, 99);
+    color: white;
+    font-weight: 700;
+    border-radius: 60px;
+}
+#main{
+    background: url("https://cdn.britannica.com/36/123536-050-95CB0C6E/Variety-fruits-vegetables.jpg");
+    background-size: cover;
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+}
+#main h1{
+     font-size: 4rem;
+     font-weight: 700;
+     background-color: rgba(248, 26, 99, 0.5);
+     padding: 5px;
+     border-radius: 10px;
+     box-shadow: 0 2px 5px rgba(0,0,0,0.1) ;
+}
+.row1{
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: aliceblue;
+}
+.btn1{
+    background: rgb(248, 26, 99) !important;
+    border: none;
+    border-radius: 60px;
+    padding: 1.5% 5%;
+    outline: none;
+}
+.img-luid{
+    border-radius: 30px;
+    transition: .4s;
+    box-shadow: 2px 6px 5px rgba(0,0,0,0.5);
+    margin-bottom: 12px;
+}
+.img-luid:hover{
+    transform: scale(1.1);
+    
+}
+h1{
+    font-weight: 700;
+    background: rgb(248, 26, 99);
+    border-radius: 60px;
+    padding: 10px;
+    color: white;
+    box-shadow: 2px 6px 5px rgba(0,0,0,0.5);
+}
+.row2{
+    padding: 1% 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 40vh;
+}
+#product{
+    margin-top: 0;
+}
+.half-screen-section {
+  min-height: 100vh !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@media (min-width: 992px) {
+  .half-screen-section {
+    min-height: 50vh !important;
+  }
+}
+.img-fluid{
+    height: 160px;
+}
+.card-body:hover{
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+    transition: 0.5s;
+    border-radius: 14px;
+}
+#about h1{
+    border: none;
+    background: none;
+    color: rgb(248, 26, 99);
+    box-shadow: none;
+    margin-top: 2%;
+   font-family: "BBH Sans Bogle", sans-serif;
+}
+#about img{
+    height: 180px;
+    width: 250px;
+    border: none;
+    border-radius: 13px;
+}
+#about{
+    padding: 3%;
+}
+#store h1{
+    background: none;
+    border: none;
+    box-shadow: none;
+    color: rgb(248, 26, 99);
+}
+#contact{
+    background:linear-gradient( rgba(0,0,0,0.5),rgba(0,0,0,0.1),rgba(0,0,0,0.5)), url("https://img.freepik.com/free-photo/portrait-girl-with-bag-with-fruit-isolated-pink-wall_169016-1402.jpg?semt=ais_hybrid&w=740&q=80");
+    background-size: cover;
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    height: 80vh;
+    width: 100%;
+    min-height: 90vh;
+    
+}
+#contact h6{
+    color: white;
+    font-style: italic;
+}
+#contact h1{
+   background: none;
+   box-shadow: none;
+   font-family: "Handlee", cursive;
+   font-size: 60px;
+}
+@media (max-width: 768px){
+   #contact h1{
+    font-size: 2.3rem;
+   }
+}
+#contact-main h1{
+    border: none;
+    background: none;
+    box-shadow: none;
+    color: black;
+}
+.btn2{
+    background: rgb(248, 26, 99);
+    color: white;
+}
+footer{
+    padding: 1% 10%;
+    background: #280A3E;
+    color: white;
+}
+footer a{
+    margin: 0 10px;
+}
+footer a:hover{
+    color: black;
+}
+.foot{
+    text-decoration: none;
+    font-weight: bold;
+}
